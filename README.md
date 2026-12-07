@@ -1,3 +1,5 @@
+Download: https://www.kingmods.net/pl/fs25/mods/85477/jednostki-masy
+
 Wyświetla poziomy napełnienia, silosy, bele, palety oraz paszę dla zwierząt w kg/t/tn/lbs zamiast w litrach.
 Github: https://github.com/KryskiPL/FS25_Tonnes
 
